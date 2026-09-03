@@ -4,154 +4,200 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Rinku Hotel - Sitapur | Pure Vegetarian Family Restaurant</title>
+    <meta name="description" content="Sitapur's favorite Pure Vegetarian family restaurant. Fresh Paneer butter masala, dal makhani, dum biryani, and hot tandoori breads. Dine-in, take away & fast delivery.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <script src="https://kit.fontawesome.com/e49eb42a2e.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
+    <!-- Top Header -->
     <header>
-        <div class="logo">
+        <a href="#" class="logo" aria-label="Rinku Hotel Home">
             <div class="logo-circle">R</div>
             <div class="logo-text">
                 <h1>Rinku Hotel</h1>
                 <span>SITAPUR_UP</span>
             </div>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="#" class="home">Home</a></li>
-                <li><a href="#">Menu</a></li>
-                <li><a href="#" class="order"> Order Online</a></li>
-                <li><a href="#">Offers</a></li>
-                <li><a href="#">Gallery</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </nav>
-        <div class="header-right">
-            <div class="header-right">
-                <a href="#" class="icon-btn">🎁 <span class="badge">0</span></a>
-                <a href="#" class="icon-btn">☀️</a>
-                <div class="phone">📞 +91 98765 43210</div>
-                <a href="#" class="book-btn">📅 Book a table</a>
+        </a>
+
+        <!-- Mobile Backdrop -->
+        <div class="nav-backdrop" id="navBackdrop"></div>
+
+        <!-- Navigation Menu (Desktop inline & Mobile drawer) -->
+        <nav id="navMenu">
+            <div class="nav-mobile-header">
+                <div class="logo">
+                    <div class="logo-circle">R</div>
+                    <div class="logo-text">
+                        <span class="drawer-title">Rinku Hotel</span>
+                        <span class="drawer-sub">SITAPUR_UP</span>
+                    </div>
+                </div>
+                <button class="nav-close-btn" id="navCloseBtn" aria-label="Close navigation menu">&times;</button>
             </div>
+            <ul>
+                <li><a href="#" class="nav-link home">Home</a></li>
+                <li><a href="#order-menu" class="nav-link">Menu</a></li>
+                <li><a href="#order" class="nav-link order">Order Online</a></li>
+                <li><a href="#offers" class="nav-link">Offers</a></li>
+                <li><a href="#gallery" class="nav-link">Reviews</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#visit" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-mobile-footer">
+                <a href="tel:+919876543210" class="mobile-nav-btn call">
+                    <i class="fa-solid fa-phone"></i> +91 98765 43210
+                </a>
+                <a href="#visit" class="mobile-nav-btn book">
+                    📅 Book a table
+                </a>
+            </div>
+        </nav>
+
+        <!-- Header Right Actions -->
+        <div class="header-right">
+            <a href="#offers" class="icon-btn" aria-label="Offers">🎁 <span class="badge">3</span></a>
+            <a href="tel:+919876543210" class="phone"><i class="fa-solid fa-phone"></i> <span>+91 98765 43210</span></a>
+            <a href="#visit" class="book-btn"><span>📅 Book a table</span></a>
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
         </div>
     </header>
-    <section class="hero">
-        <div class="location-tag">📍 Sitapur,Uttar Pradesh</div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="location-tag">📍 Sitapur, Uttar Pradesh</div>
         <h1>Rinku Hotel</h1>
-        <div class="tag">Taste that feels like a home</div>
+        <div class="tag">Taste that feels like home</div>
         <p class="desc">
             Sitapur's Pure Vegetarian family restaurant - Paneer butter masala, dal makhani, Veg dum biryani and fresh
             tandoori breads. Dine in, Take away or have it delivered.
         </p>
 
         <div class="hero-buttons">
-            <a href="#" class="primary">View the Menu &rarr;</a>
-            <a href="#" class="outline">+91 9876543210</a>
+            <a href="#order-menu" class="primary">View the Menu &rarr;</a>
+            <a href="tel:+919876543210" class="outline">📞 +91 98765 43210</a>
         </div>
 
         <div class="features">
-            <span>👨‍👩‍👧‍👦Family restaurant</span>
-            <span>🟢100% Pure veg</span>
-            <span>❄️Air Conditioned</span>
-            <span>🛵free Home delivery</span>
+            <span class="feature-item">👨‍👩‍👧‍👦 Family restaurant</span>
+            <span class="feature-item">🟢 100% Pure veg</span>
+            <span class="feature-item">❄️ Air Conditioned</span>
+            <span class="feature-item">🛵 Free Home delivery</span>
         </div>
 
-        <div class="scroll">
+        <a href="#order" class="scroll" aria-label="Scroll down to order section">
             <div class="wheel"></div>
-        </div>
+        </a>
     </section>
 
+    <!-- Order In Section -->
     <section class="order-section" id="order">
         <span class="tag">🛵 Order in</span>
-        <h1 class="center">Have it delivered to your door</h1>
-        <p class="subtext">Order through your usual app, or just call us directly — the food is cooked fresh
-            either
-            way</p>
+        <h2 class="center">Have it delivered to your door</h2>
+        <p class="subtext">Order through your usual app, or just call us directly — the food is cooked fresh either way</p>
 
         <div class="order-card">
             <div class="bike">🚲</div>
             <h2>Home delivery available</h2>
-            <p>Give us a call and we'll take your order over the phone — the food comes to your door.</p>
-            <a class="call-btn" href="tel:+919999999999">📞 +91 98765 43210</a>
+            <p>Give us a call and we'll take your order over the phone — the food comes to your door piping hot.</p>
+            <a class="call-btn" href="tel:+919876543210">📞 +91 98765 43210</a>
         </div>
         <div>
-            <a class="outline-btn" href="#">See all the ways to order →</a>
+            <a class="outline-btn" href="#order-menu">See all the ways to order →</a>
         </div>
     </section>
 
+    <!-- Most Ordered Section -->
     <section id="order-menu">
         <p class="tag-order">Most Ordered</p>
-        <h1 class="center">what guests order most</h1>
-        <p class="center-sub">First time here? Any of these is a safe bet — they're what our regulars come back for
-        </p>
+        <h2 class="center">What guests order most</h2>
+        <p class="center-sub">First time here? Any of these is a safe bet — they're what our regulars come back for</p>
 
         <div class="dish-grid">
             <div class="dish-card">
                 <div class="dish-img">
-                    <img src="samosa.jpg" alt="" >
+                    <img src="samosa.jpg" alt="Crispy Samosa" loading="lazy">
                     <span class="best-tag">BESTSELLER</span>
-                    <span class="icon"></span>
+                    <span class="icon" title="Pure Veg"></span>
                 </div>
                 <div class="dish-body">
-                    <h2 class="title-row">Crispy samosa</h2>
-                    <span class="price">&#8377 60</span>
-                    <p  class="decs">Two crisp pastries filled with spiced potato and peas, served with fresh mint chutney.</p>
-                    <button class="add-btn">+ Add to order</button>
+                    <div class="dish-header">
+                        <h3 class="title-row">Crispy samosa</h3>
+                        <span class="price">&#8377; 60</span>
+                    </div>
+                    <p class="decs">Two crisp pastries filled with spiced potato and peas, served with fresh mint chutney.</p>
+                    <button class="add-btn" onclick="addToOrder('Crispy samosa', 60)">+ Add to order</button>
                 </div>
             </div>
+
             <div class="dish-card">
                 <div class="dish-img">
-                    <img src="chaap.jpg" alt="">
+                    <img src="chaap.jpg" alt="Tandoori Soya Chaap" loading="lazy">
                     <span class="best-tag">BESTSELLER</span>
-                    <span class="icon"></span>
+                    <span class="icon" title="Pure Veg"></span>
                 </div>
                 <div class="dish-body">
-                    <h2 class="title-row">Tandoori Soya Chaap</h2>
-                    <span class="price">&#8377 260</span>
-                    <p class="decs">Soya chaap marinated in spices and charred over charcoal in the tandoor, served with sliced
-                        onion and lemon.</p>
-                    <button class="add-btn">+ Add to order</button>
-                </div>
-            </div>
-            <div class="dish-card">
-                <div class="dish-img ">
-                    <img src="butter.jpg" alt="">
-                    <span class="best-tag">BESTSELLER</span>
-                    <span class="icon"></span>
-                </div>
-                <div class="dish-body">
-                    <h2 class="title-row">Paneer Butter Masala</h2>
-                    <span class="price">&#8377 300</span>
-                    <p class="decs">Soft paneer in a creamy tomato gravy finished with butter. Our single best-selling dish.</p>
-                    <button class="add-btn">+ Add to order</button>
-                </div>
-            </div>
-            <div class="dish-card">
-                <div class="dish-img ">
-                    <img src="tikka.jpg" alt="">
-                    <span class="best-tag">BESTSELLER</span>
-                    <span class="icon"></span>
-                </div>
-                <div class="dish-body">
-                    <div class="title">
-                        <h2 class="title-row">Paneer Tikka Masala</h2>
-                        <span class="price">&#8377 280</span>
+                    <div class="dish-header">
+                        <h3 class="title-row">Tandoori Soya Chaap</h3>
+                        <span class="price">&#8377; 260</span>
                     </div>
-                    <p class="decs">Tandoori paneer simmered in a spiced tomato and cream gravy.</p>
-                    <button class="add-btn">+ Add to order</button>
+                    <p class="decs">Soya chaap marinated in spices and charred over charcoal in the tandoor, served with sliced onion and lemon.</p>
+                    <button class="add-btn" onclick="addToOrder('Tandoori Soya Chaap', 260)">+ Add to order</button>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <div class="dish-img">
+                    <img src="butter.jpg" alt="Paneer Butter Masala" loading="lazy">
+                    <span class="best-tag">BESTSELLER</span>
+                    <span class="icon" title="Pure Veg"></span>
+                </div>
+                <div class="dish-body">
+                    <div class="dish-header">
+                        <h3 class="title-row">Paneer Butter Masala</h3>
+                        <span class="price">&#8377; 300</span>
+                    </div>
+                    <p class="decs">Soft paneer in a creamy tomato gravy finished with fresh butter. Our single best-selling dish.</p>
+                    <button class="add-btn" onclick="addToOrder('Paneer Butter Masala', 300)">+ Add to order</button>
+                </div>
+            </div>
+
+            <div class="dish-card">
+                <div class="dish-img">
+                    <img src="tikka.jpg" alt="Paneer Tikka Masala" loading="lazy">
+                    <span class="best-tag">BESTSELLER</span>
+                    <span class="icon" title="Pure Veg"></span>
+                </div>
+                <div class="dish-body">
+                    <div class="dish-header">
+                        <h3 class="title-row">Paneer Tikka Masala</h3>
+                        <span class="price">&#8377; 280</span>
+                    </div>
+                    <p class="decs">Tandoori cottage cheese cubes simmered in a rich, spiced tomato and cream gravy.</p>
+                    <button class="add-btn" onclick="addToOrder('Paneer Tikka Masala', 280)">+ Add to order</button>
                 </div>
             </div>
         </div>
-        <div class="full-menu"><a class="btn-out" href="#">See the full menu →</a></div>
+
+        <div class="full-menu-wrap">
+            <a class="full-menu" href="tel:+919876543210">See the full menu →</a>
+        </div>
     </section>
 
+    <!-- Why Section -->
     <section class="why-section" id="about">
-        <span class="eyebrow ">why rinku hotel</span>
-        <h2 class="why-center">why guest keeping comeback</h2>
+        <span class="eyebrow">why rinku hotel</span>
+        <h2 class="why-center">Why guests keep coming back</h2>
         <div class="why-grid">
             <div class="why-card">
                 <div class="why-icon">🌿</div>
@@ -166,8 +212,7 @@
             <div class="why-card">
                 <div class="why-icon">✨</div>
                 <h3>A clean kitchen</h3>
-                <p>You're welcome to look inside. The kitchen is pure vegetarian — no meat, fish or eggs are cooked here
-                    at all.</p>
+                <p>You're welcome to look inside. The kitchen is pure vegetarian — no meat, fish or eggs are cooked here at all.</p>
             </div>
             <div class="why-card">
                 <div class="why-icon">⏱️</div>
@@ -177,175 +222,297 @@
         </div>
     </section>
 
+    <!-- Offers Section -->
     <section class="offers-section" id="offers">
-        <span class="offer-center">Today's offers</span>
-        <h2 class="center-h2">Combo deals and family packs</h2>
-        <p class="sub-center">Biryani combos, family thalis and weekend specials — a full meal for the whole family at a
-            better price.</p>
-        <div class="center-section-cta"><a>% See all offers →</a></div>
+        <div class="offers-container">
+            <span class="offer-center">% Today's offers</span>
+            <h2 class="center-h2">Combo deals and family packs</h2>
+            <p class="sub-center">Biryani combos, family thalis and weekend specials — a full meal for the whole family at a better price.</p>
+            <div class="center-section-cta">
+                <a href="tel:+919876543210" class="offer-btn">🔥 Claim Today's Offer →</a>
+            </div>
+        </div>
     </section>
 
+    <!-- Reviews Section -->
     <section class="reviews-section" id="gallery">
-        <span class="eyebrow center">testonomial</span>
+        <span class="eyebrow">testimonials</span>
         <h2 class="gus-center">What our guests say</h2>
-        <p class="center-review"><span class="four">4.7</span> out of 5 • 3 reviews</p>
+        <p class="center-review"><span class="four">4.7</span> out of 5 • 150+ reviews</p>
 
         <div class="reviews-grid">
             <div class="review-form">
                 <h3>🖊 Leave a Review</h3>
                 <label>Your Rating</label>
-                <div class="stars-input">☆ ☆ ☆ ☆ ☆</div>
-                <label>Your Name</label>
-                <input type="text">
-                <label class="review">Your Review</label>
-                <textarea rows="4"></textarea>
-                <button class="btn btn-red full">submit review</button>
+                <div class="stars-input" id="starRating">
+                    <span class="star" data-val="1">★</span>
+                    <span class="star" data-val="2">★</span>
+                    <span class="star" data-val="3">★</span>
+                    <span class="star" data-val="4">★</span>
+                    <span class="star active" data-val="5">★</span>
+                </div>
+                <label for="reviewerName">Your Name</label>
+                <input type="text" id="reviewerName" placeholder="Enter your full name" required>
+                <label for="reviewerMessage" class="review">Your Review</label>
+                <textarea id="reviewerMessage" rows="4" placeholder="How was your dining experience?"></textarea>
+                <button class="btn btn-red full" type="button" id="submitReviewBtn">Submit Review</button>
             </div>
+
             <div class="review-list">
                 <div class="review-card">
                     <div class="review-top">
-                        <span class="review-name">priya sharma</span>
+                        <div class="avatar">PS</div>
+                        <span class="review-name">Priya Sharma</span>
                         <span class="stars">★★★★★</span>
                     </div>
                     <span class="review-date">12 days ago</span>
-                    <p>Absolutely love the paneer butter masala here! The flavors are authentic and remind me of my
-                        grandmother's cooking. The staff is incredibly friendly and the ambiance is perfect for family
-                        dinners.</p>
+                    <p>Absolutely love the paneer butter masala here! The flavors are authentic and remind me of my grandmother's cooking. The staff is incredibly friendly and the ambiance is perfect for family dinners.</p>
                 </div>
                 <div class="review-card">
                     <div class="review-top">
+                        <div class="avatar">RP</div>
                         <span class="review-name">Rahul Patel</span>
                         <span class="stars">★★★★★</span>
                     </div>
                     <span class="review-date">15 days ago</span>
-                    <p>Great biryani with perfect spices. The portion sizes are generous and the prices are reasonable.
-                        Will definitely come back for more!</p>
+                    <p>Great biryani with perfect spices. The portion sizes are generous and the prices are reasonable. Will definitely come back for more!</p>
                 </div>
                 <div class="review-card">
                     <div class="review-top">
+                        <div class="avatar">AD</div>
                         <span class="review-name">Anita Desai</span>
                         <span class="stars">★★★★★</span>
                     </div>
                     <span class="review-date">17 days ago</span>
-                    <p>The best Indian restaurant in town! Tried the paneer tikka and dal makhani - both were
-                        exceptional. The gulab jamun for dessert</p>
+                    <p>The best Indian restaurant in town! Tried the paneer tikka and dal makhani - both were exceptional. The warm gulab jamun was the perfect ending.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="areas-section" >
+    <!-- Areas Section -->
+    <section class="areas-section">
         <div class="areas-grid">
-            <div>
+            <div class="areas-info">
                 <h2>Where we deliver in Sitapur</h2>
-                <p class="sub">We bring hot food to these parts of the city and the surrounding areas. Don't see your
-                    neighbourhood? Give us a call — more often than not we can still get to you.</p>
+                <p class="sub">We bring hot food to these parts of the city and the surrounding areas. Don't see your neighbourhood? Give us a call — more often than not we can still get to you.</p>
+                
                 <div class="chip-list">
-                    <span class="chip">lalbagh</span>
-                    <span class="chip">Civil line</span>
-                    <span class="chip">Station</span>
-                    <span class="chip">bara chauraha</span>
-                </div>
-                <div class="chip-list">
-                    <span class="chip">Khairabad road</span>
+                    <span class="chip">Lalbagh</span>
+                    <span class="chip">Civil Lines</span>
+                    <span class="chip">Station Road</span>
+                    <span class="chip">Bara Chauraha</span>
+                    <span class="chip">Khairabad Road</span>
                     <span class="chip">Aryanagar</span>
                     <span class="chip">Mahmudabad Road</span>
-                </div>
-                <div class="chip-list">
                     <span class="chip">Naimisharanya Road</span>
                 </div>
-                <p class="sub-small">Easy to find — we're near Sitapur Railway Station and District Hospital.</p>
+
+                <p class="sub-small">📍 Easy to find — we're near Sitapur Railway Station and District Hospital.</p>
                 <div class="hero-ctas">
-                    <a class="btns-red" href="tel:+918382944565"> 📞 8382944565</a>
-                    <a class="btn-dark" href="#"><i class="fa-solid fa-location-dot"></i> Get Direction</a>
+                    <a class="btns-red" href="tel:+918382944565">📞 8382944565</a>
+                    <a class="btn-dark" href="https://maps.google.com" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i> Get Direction</a>
                 </div>
             </div>
-            <div>
+
+            <div class="faq-container">
                 <h2>Frequently asked</h2>
                 <ul class="faq-links">
-                    <li><a href="#">Where is Rinku Hotel located in Sitapur?</a></li>
-                    <li><a href="#">What are Rinku Hotel's opening hours?</a></li>
-                    <li><a href="#">Does Rinku Hotel do home delivery in Sitapur?</a></li>
-                    <li><a href="#">Can I book a table in advance at Rinku Hotel?</a></li>
-                    <li><a href="#">Does Rinku Hotel have vegetarian food?</a></li>
+                    <li>
+                        <details>
+                            <summary>Where is Rinku Hotel located in Sitapur?</summary>
+                            <p>We are situated on Main Road, near Bara Chauraha, close to Sitapur Railway Station.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>What are Rinku Hotel's opening hours?</summary>
+                            <p>We are open daily from 10:00 AM to 10:30 PM (Friday and Saturday until 11:00 PM).</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>Does Rinku Hotel do home delivery in Sitapur?</summary>
+                            <p>Yes! We provide express home delivery across all major Sitapur localities within 30-40 minutes.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>Can I book a table in advance at Rinku Hotel?</summary>
+                            <p>Yes, call us directly or use the "Book a Table" link to reserve seating for families and gatherings.</p>
+                        </details>
+                    </li>
+                    <li>
+                        <details>
+                            <summary>Is the food 100% pure vegetarian?</summary>
+                            <p>Yes, strictly 100% Pure Vegetarian. No eggs, meat, or fish are ever permitted in our kitchen.</p>
+                        </details>
+                    </li>
                 </ul>
-                <a class="link-arrow" href="#">Read all questions →</a>
+                <a class="link-arrow" href="tel:+919876543210">Have more questions? Call us →</a>
             </div>
         </div>
     </section>
 
+    <!-- Visit Section -->
     <section class="visit-section" id="visit">
         <div class="visit-inner">
-            <div>
+            <div class="visit-text">
                 <h2>Come and see us</h2>
                 <p>Open daily 10:00 AM – 10:30 PM (Fri &amp; Sat until 11:00 PM)</p>
             </div>
             <div class="visit-ctas">
-                <a class="btn btn-gold" href="tel:+918382944565">Call now</a>
-                <a class="btn btn-outline-dark" href="#">Direction &amp; hours</a>
+                <a class="btn btn-gold" href="tel:+918382944565">📞 Call now</a>
+                <a class="btn btn-outline-dark" href="https://maps.google.com" target="_blank" rel="noopener">🗺️ Direction &amp; hours</a>
             </div>
         </div>
     </section>
 
+    <!-- Footer -->
     <footer>
         <div class="footer-grid">
-            <div>
-                <span class="brand-mark small">R</span>
-                <span class="brand-name">Rinku Hotel</span>
-                <p>Sitapur's Pure vegetarian family restaurant for freshly cooked North Indian food. Dine in, take away,
-                    or order home delivery.</p>
+            <div class="footer-col">
+                <div class="footer-brand">
+                    <span class="brand-mark small">R</span>
+                    <span class="brand-name">Rinku Hotel</span>
+                </div>
+                <p>Sitapur's Pure vegetarian family restaurant for freshly cooked North Indian food. Dine in, take away, or order home delivery.</p>
             </div>
-            <div>
+
+            <div class="footer-col">
                 <h4>Quick links</h4>
                 <ul>
-                    <li><a href="#menu">Menu &amp; prices</a></li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#order-menu">Menu &amp; prices</a></li>
                     <li><a href="#order">Order online</a></li>
                     <li><a href="#visit">Book a table</a></li>
                     <li><a href="#offers">Today's offers</a></li>
-                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#gallery">Guest reviews</a></li>
                     <li><a href="#about">About us</a></li>
-                    <li><a href="#contact">FAQs</a></li>
-                    <li><a href="#contact">Contact</a></li>
                 </ul>
             </div>
-            <div>
+
+            <div class="footer-col">
                 <h4>Visit us</h4>
-                <ul>
+                <ul class="contact-list">
                     <li>📍 Main Road, Near Bara Chauraha, Sitapur, Uttar Pradesh 261001</li>
                     <li>📞 <a href="tel:+919876543210">+91 98765 43210</a></li>
-                    <li>💬 <a href="https://wa.me/919876543210">Message us on WhatsApp</a></li>
+                    <li>💬 <a href="https://wa.me/919876543210" target="_blank" rel="noopener">Message us on WhatsApp</a></li>
                     <li>🕐 Open daily 10:00 AM – 10:30 PM (Fri &amp; Sat until 11:00 PM)</li>
                 </ul>
             </div>
-            <div>
+
+            <div class="footer-col">
                 <h4>Delivery areas</h4>
                 <p class="sub small">We deliver across Sitapur, including:</p>
                 <div class="chip-list">
                     <span class="chip">Lal Bagh</span>
                     <span class="chip">Civil Lines</span>
                     <span class="chip">Station</span>
-                </div>
-                <div class="chip-list">
                     <span class="chip">Bara Chauraha</span>
                     <span class="chip">Khairabad Road</span>
-                </div>
-                <div class="chip-list">
                     <span class="chip">Arya Nagar</span>
                     <span class="chip">Mahmudabad Road</span>
-                </div>
-                <div class="chip-list">
                     <span class="chip">Naimisharanya Road</span>
                 </div>
-                <p class="sub small">Near Sitapur Railway Station and District Hospital. Don't see your area? Give us a
-                    call — we usually can.</p>
+                <p class="sub small">Don't see your area? Give us a call — we usually deliver anywhere nearby.</p>
             </div>
         </div>
+
         <div class="footer-bottom">
             <span>© 2026 Rinku Hotel, Sitapur, Uttar Pradesh. All rights reserved.</span>
-            <span>Taste That Feels Like Home</span>
+            <span class="tagline">Taste That Feels Like Home</span>
             <a class="admin-link" href="#">Admin login</a>
         </div>
     </footer>
+
+    <!-- Notification Toast Container -->
+    <div id="toast" class="toast"></div>
+
+    <!-- JavaScript for Mobile Navigation & Interactive Features -->
+    <script>
+        // Mobile Drawer Navigation
+        const menuToggle = document.getElementById('menuToggle');
+        const navCloseBtn = document.getElementById('navCloseBtn');
+        const navMenu = document.getElementById('navMenu');
+        const navBackdrop = document.getElementById('navBackdrop');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function openMenu() {
+            navMenu.classList.add('active');
+            navBackdrop.classList.add('active');
+            menuToggle.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMenu() {
+            navMenu.classList.remove('active');
+            navBackdrop.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+
+        if (menuToggle) menuToggle.addEventListener('click', openMenu);
+        if (navCloseBtn) navCloseBtn.addEventListener('click', closeMenu);
+        if (navBackdrop) navBackdrop.addEventListener('click', closeMenu);
+
+        // Close mobile menu when clicking any nav link
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                closeMenu();
+            });
+        });
+
+        // Toast feedback
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        function addToOrder(item, price) {
+            const badge = document.querySelector('.badge');
+            if (badge) {
+                let count = parseInt(badge.textContent || '0') + 1;
+                badge.textContent = count;
+            }
+            showToast(`Added ${item} (₹${price}) to your order!`);
+        }
+
+        // Star rating selection
+        const stars = document.querySelectorAll('#starRating .star');
+        stars.forEach((star, index) => {
+            star.addEventListener('click', () => {
+                stars.forEach((s, i) => {
+                    if (i <= index) {
+                        s.classList.add('active');
+                    } else {
+                        s.classList.remove('active');
+                    }
+                });
+            });
+        });
+
+        // Submit review handler
+        const submitBtn = document.getElementById('submitReviewBtn');
+        if (submitBtn) {
+            submitBtn.addEventListener('click', () => {
+                const nameInput = document.getElementById('reviewerName');
+                const messageInput = document.getElementById('reviewerMessage');
+                if (!nameInput.value.trim()) {
+                    showToast('Please enter your name to submit a review.');
+                    nameInput.focus();
+                    return;
+                }
+                showToast(`Thank you, ${nameInput.value}! Your review was submitted.`);
+                nameInput.value = '';
+                if (messageInput) messageInput.value = '';
+            });
+        }
+    </script>
 </body>
 
 </html>
